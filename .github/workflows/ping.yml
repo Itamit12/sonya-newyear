@@ -3,6 +3,6 @@ on:
   workflow_dispatch:
 jobs:
   ping:
-    runs-on: ubuntu-22.04
+    runs-on: windows-latest
     steps:
       - run: echo ok
